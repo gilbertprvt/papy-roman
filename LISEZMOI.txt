@@ -1,0 +1,28 @@
+LES ROMANS DE PAPY — mettre le site en ligne sur GitHub
+=======================================================
+
+Même principe que « papy-la-popote » : un site GitHub Pages, sans rien à installer.
+
+1. Sur github.com, créer un nouveau dépôt public, par exemple « les-romans-de-papy ».
+2. Dans le dépôt : « Add file » > « Upload files », puis glisser TOUT le contenu
+   de ce dossier (index.html, sw.js, les dossiers commun, images,
+   icones…). Valider avec « Commit changes ».
+   (Le fichier caché .nojekyll est utile mais pas indispensable.)
+3. « Settings » > « Pages » > Source : « Deploy from a branch », branche « main »,
+   dossier « / (root) » > « Save ».
+4. Après une à deux minutes, le site est à l'adresse :
+   https://gilbertprvt.github.io/les-romans-de-papy/
+
+Contenu
+- index.html      : tout le site : l'étagère, la liseuse et le texte des deux romans
+- images/         : les couvertures
+- sw.js, manifest : installation sur l'écran d'accueil et lecture sans connexion
+
+Lecture
+- Toucher à droite (ou glisser vers la gauche, ou flèche →) : page suivante
+- Toucher à gauche (ou flèche ←) : page précédente
+- Toucher au milieu : menu (bibliothèque, sommaire, A− / A+, nuit, plein écran, curseur)
+- La page lue est retenue sur chaque appareil : en revenant, le livre se rouvre au même endroit.
+
+Corriger un roman plus tard : renvoyer le manuscrit Word à Claude pour qu'il refasse
+le fichier index.html, puis le remplacer sur GitHub.
