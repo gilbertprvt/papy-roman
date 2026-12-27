@@ -1,7 +1,7 @@
 {
- "name": "Les romans de Papy",
- "short_name": "Romans de Papy",
- "description": "Les deux romans de Gilbert Privat, à lire page après page.",
+ "name": "Le roman de Papy",
+ "short_name": "Roman de Papy",
+ "description": "« Le berger de Vialet », roman de Gilbert Privat, à lire page après page.",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",
