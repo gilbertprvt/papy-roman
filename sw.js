@@ -1,7 +1,7 @@
-/* Le roman de Papy — lecture sans connexion.
-   La page et le livre viennent d'abord d'Internet (pour avoir la dernière version),
+/* Les romans de Papy — lecture sans connexion.
+   La page et les livres viennent d'abord d'Internet (pour avoir la dernière version),
    et de la mémoire de l'appareil quand il n'y a pas de connexion. */
-const CACHE = 'romans-papy-v5';
+const CACHE = 'romans-papy-v6';
 const FICHIERS = [
   './', 'index.html', 'commun/romans.css', 'manifest.webmanifest',
   'icones/favicon-48.png', 'icones/apple-touch-icon.png', 'icones/icone-192.png', 'icones/icone-512.png'
